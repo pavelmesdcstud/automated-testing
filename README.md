@@ -8,13 +8,15 @@ rejected; positive values that fail the inequality are not a triangle.
 
 | Domain / boundary | Example (a, b, c) | Expected |
 |---|---|---|
-| Smallest positive sides | 1, 1, 1 | Acute |
+| Smallest acute triangle | 1, 1, 1 | Acute |
+| Smallest obtuse triangle | 2, 2, 3 | Obtuse |
 | Below angle boundary | 3, 4, 4 | Acute |
 | Angle boundary and permutations | 3, 4, 5; 5, 3, 4; 3, 5, 4 | Right |
 | Above angle boundary | 3, 4, 6 | Obtuse |
 | Just inside triangle boundary | 2, 3, 4 | Obtuse |
 | Triangle boundary | 2, 3, 5 | Not a triangle |
 | Outside triangle boundary | 2, 3, 6 | Not a triangle |
+| Outside triangle boundary with maximum integer side | 1, 4, 2147483647 | Not a triangle |
 | Maximum integer sides | 2147483647, 2147483647, 2147483647 | Acute |
 | Large sides and minimum side | 1, 2147483647, 2147483647 | Acute |
 | Zero or negative in each position | 0, 1, 1; 1, 0, 1; 1, 1, 0; -1, 1, 1; 1, -1, 1; 1, 1, -1 | Invalid |
